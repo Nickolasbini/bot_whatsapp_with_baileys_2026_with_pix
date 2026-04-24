@@ -8,7 +8,7 @@ import fs from 'fs';
 import { MercadoPagoConfig, Payment } from 'mercadopago';
 import QRCode from 'qrcode';
 
-const allowedSenders = ['554184320432@s.whatsapp.net'];
+const allowedSenders = ['554199999999@s.whatsapp.net'];
 const AUTH_FOLDER = 'auth_info_baileys';
 
 const client = new MercadoPagoConfig({ accessToken: process.env.MERCADOPAGO_ACCESS_TOKEN });
